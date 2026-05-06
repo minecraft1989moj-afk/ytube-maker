@@ -1,4 +1,4 @@
-name: Deploy Static Content
+name: static.yml
 on:
   push:
     branches: ["main"] # Make sure this matches your branch name
