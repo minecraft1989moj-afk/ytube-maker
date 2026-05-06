@@ -1,0 +1,30 @@
+// Version: 1.0.0
+type GenerationRequest__495486973 =
+  {
+    titleLength : TitleLength__754931027;
+    tone : Tone__890055005;
+    topic : Text
+  };
+type HistoryEntry__418525487 =
+  {
+    createdAt : Timestamp__301639476;
+    id : Nat;
+    request : GenerationRequest__495486973;
+    suggestions : Suggestions__546471417
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Suggestions__546471417 = {descriptions : [Text]; titles : [Text]};
+type Timestamp__301639476 = Int;
+type TitleLength__754931027 = {#long; #medium; #short};
+type Tone__890055005 =
+  {#casual; #clickbait; #humorous; #inspirational; #professional};
+actor {
+  stable history :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?HistoryEntry__418525487]];
+      var elementIndex : Nat__490723111
+    };
+  stable var nextId : Nat
+};

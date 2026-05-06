@@ -1,0 +1,22 @@
+{
+  "overview": "A YouTube title and description maker that helps creators generate AI-powered, optimized title and description suggestions. Users input their video topic, choose a tone and title length, and get multiple suggestion sets they can copy to clipboard instantly.",
+  "features": [
+    "Video topic/keyword input with tone and length controls",
+    "Generate multiple title and description suggestion pairs",
+    "Copy-to-clipboard for individual titles, descriptions, or full pairs",
+    "Recent generations history for quick reference",
+    "Toast notifications on copy actions",
+    "Mobile and desktop responsive layout"
+  ],
+  "category": "tool",
+  "tags": [
+    "youtube",
+    "content-creation",
+    "titles",
+    "descriptions",
+    "ai",
+    "copywriting",
+    "creator-tools"
+  ],
+  "last_updated": "2026-05-05T17:17:08.937Z"
+}

@@ -1,0 +1,38 @@
+type Tone = 
+ variant {
+   casual;
+   clickbait;
+   humorous;
+   inspirational;
+   professional;
+ };
+type TitleLength = 
+ variant {
+   long;
+   medium;
+   short;
+ };
+type Timestamp = int;
+type Suggestions = 
+ record {
+   descriptions: vec text;
+   titles: vec text;
+ };
+type HistoryEntry = 
+ record {
+   createdAt: Timestamp;
+   id: nat;
+   request: GenerationRequest;
+   suggestions: Suggestions;
+ };
+type GenerationRequest = 
+ record {
+   titleLength: TitleLength;
+   tone: Tone;
+   topic: text;
+ };
+service : {
+  clearHistory: () -> ();
+  generate: (request: GenerationRequest) -> (Suggestions);
+  getHistory: () -> (vec HistoryEntry) query;
+}
